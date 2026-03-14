@@ -98,19 +98,22 @@ Comandos aprendidos
 
 
  PROBLEMAS ENCONTRADOS Y SOLUCIONES
+
+
 Problema 1: Error al iniciar la máquina virtual
 Error: 0xc0000405 en Windows
 
 Solución:
 
-Se desinstaló y reinstaló VirtualBox en C:\Program Files
-
-Se desactivó temporalmente el firewall de Windows
-
-Funcionó correctamente después del reinicio
+1. Se desinstaló y reinstaló VirtualBox en C:\Program Files
+1. Se desactivó temporalmente el firewall de Windows
+1. Funcionó correctamente después del reinicio
 
 Problema 2: Pantalla pequeña en Ubuntu
-Solución: Instalación de Guest Additions
+
+1. Solución: Instalación de Guest Additions
+
+
 
 ✅ VERIFICACIÓN DE LOGROS
 VirtualBox instalado correctamente
