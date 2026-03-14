@@ -68,31 +68,33 @@ Comandos aprendidos
 
 💻 COMANDOS APRENDIDOS
 
-pwd - Muestra el directorio actual
-ls - Lista archivos y carpetas
-cd - Cambia de directorio
-mkdir - Crea una carpeta
-touch - Crea un archivo vacío
-rm - Elimina archivos
-rm -r - Elimina carpetas y su contenido
-cp - Copia archivos
-mv - Mueve o renombra archivos
-cat - Muestra el contenido de un archivo
-nano - Editor de texto en terminal
-sudo - Ejecuta comandos como superusuario
-apt - Gestor de paquetes de Ubuntu
-chmod - Cambia permisos de archivos
-chown - Cambia propietario de archivos
-ps - Muestra procesos en ejecución
-kill - Termina un proceso por su ID
-grep - Busca texto dentro de archivos
-df - Muestra espacio en discos
-du - Muestra tamaño de carpetas
-ifconfig - Muestra configuración de red
-ping - Prueba conectividad
-wget - Descarga archivos desde internet
-tar - Comprime o descomprime archivos
-man - Muestra el manual de un comando
+1. pwd - Muestra el directorio actual
+1. ls - Lista archivos y carpetas
+1. cd - Cambia de directorio
+1. mkdir - Crea una carpeta
+1. touch - Crea un archivo vacío
+1. rm - Elimina archivos
+1. rm -r - Elimina carpetas y su contenido
+1. cp - Copia archivos
+1. mv - Mueve o renombra archivos
+1. cat - Muestra el contenido de un archivo
+1. nano - Editor de texto en terminal
+1. sudo - Ejecuta comandos como superusuario
+1. apt - Gestor de paquetes de Ubuntu
+1. chmod - Cambia permisos de archivos
+1. chown - Cambia propietario de archivos
+1. ps - Muestra procesos en ejecución
+1. kill - Termina un proceso por su ID
+1. grep - Busca texto dentro de archivos
+1. df - Muestra espacio en discos
+1. du - Muestra tamaño de carpetas
+1. ifconfig - Muestra configuración de red
+1. ping - Prueba conectividad
+1. wget - Descarga archivos desde internet
+1. tar - Comprime o descomprime archivos
+1. man - Muestra el manual de un comando
+
+***
 
 
  PROBLEMAS ENCONTRADOS Y SOLUCIONES
