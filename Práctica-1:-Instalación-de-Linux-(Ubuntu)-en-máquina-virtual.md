@@ -1,36 +1,125 @@
-# Práctica 1: Instalación de Linux (Ubuntu) en máquina virtual
+# 🐧 Práctica 1: Instalación de Linux (Ubuntu) en máquina virtual
 
-## DATOS GENERALES
-**Fecha:** 14 de marzo de 2026
-**Responsable:** José Armando González Romero
-**Curso:** Curso 1 - Fundamentos del Soporte Técnico
-**Tiempo:** 2.5 horas
+---
 
-## OBJETIVO
-Instalar Ubuntu en una máquina virtual para aprender Linux desde cero.
+## 📋 DATOS GENERALES
 
-## HERRAMIENTAS
-- VirtualBox 7.0.18
-- Ubuntu Desktop 24.04 LTS
+| Campo | Valor |
+|-------|-------|
+| **Fecha de realización** | 14 de marzo de 2026 |
+| **Responsable** | José Armando González Romero |
+| **Curso relacionado** | Curso 1: Fundamentos del Soporte Técnico |
+| **Tiempo invertido** | 2.5 horas |
 
-## PROCEDIMIENTO
-1. Instalar VirtualBox
-2. Descargar ISO de Ubuntu
-3. Crear VM con 4GB RAM, 2 núcleos, 25GB disco
-4. Instalar Ubuntu (idioma español, usuario jose)
-5. Instalar Guest Additions
+---
 
-## COMANDOS APRENDIDOS
-- pwd: muestra directorio actual
-- ls: lista archivos
-- cd: cambia directorio
-- mkdir: crea carpeta
-- sudo: superusuario
-- apt: gestor de paquetes
+## 🎯 OBJETIVO
 
-## PROBLEMAS ENCONTRADOS
-- Error 0xc0000405: se solucionó reinstalando VirtualBox
-- Pantalla pequeña: se solucionó con Guest Additions
+Instalar y configurar Ubuntu en una máquina virtual para aprender el sistema operativo Linux desde cero, comprender su estructura y manejar la terminal básica.
 
-## ESTADO
-✅ COMPLETADA
+---
+
+## 🛠️ HERRAMIENTAS UTILIZADAS
+
+| Herramienta | Versión | Descarga |
+|-------------|---------|----------|
+| VirtualBox | 7.0.18 | [Descargar](https://www.virtualbox.org/) |
+| Ubuntu Desktop | 24.04 LTS | [Descargar](https://ubuntu.com/download/desktop) |
+
+---
+
+## 📝 PROCEDIMIENTO
+
+### 1. Instalación de VirtualBox
+- Se descargó el instalador desde la página oficial
+- Se ejecutó el instalador con opciones por defecto
+- Se reinició la PC después de la instalación
+
+### 2. Descarga de ISO de Ubuntu
+- Se descargó la versión 24.04 LTS (Long Term Support)
+- Archivo de 5.8 GB aproximadamente
+
+### 3. Creación de la máquina virtual
+Nombre: Ubuntu Linux
+Tipo: Linux
+Versión: Ubuntu (64-bit)
+Memoria RAM: 4096 MB
+Procesadores: 2
+Disco duro: 25 GB (tipo VDI, reservado dinámicamente)
+
+
+### 4. Instalación de Ubuntu
+- Se inició la máquina virtual
+- Se siguió el asistente de instalación (idioma español, teclado español)
+- Se creó usuario "jose" con contraseña
+
+### 5. Instalación de Guest Additions
+- En el menú de VirtualBox: Dispositivos → Insertar imagen de CD de Guest Additions
+- En la terminal de Ubuntu:
+  ```bash
+  sudo apt update
+  sudo apt install build-essential dkms -y
+  sudo mount /dev/cdrom /mnt
+  cd /mnt
+  sudo ./VBoxLinuxAdditions.run
+  sudo reboot⚠<html>
+
+Comandos aprendidos 
+
+> > * pwd | Muestra el directorio actual | /home/jose
+> > * ls | Lista archivos y carpetas | ls -la
+> > * cd | Cambia de directorio | cd Documentos
+> > * mkdir | Crea una carpeta | mkdir practicas
+> > * touch | Crea un archivo vacío | touch archivo.txt
+> > * rm | Elimina archivos | rm archivo.txt
+> > * cp | Copia archivos | cp origen.txt destino.txt
+> > * mv | Mueve o renombra | mv viejo.txt nuevo.txt
+> > * sudo | Ejecuta como superusuario | sudo apt update
+> > * apt | Gestor de paquetes | sudo apt install firefox
+
+
+ PROBLEMAS ENCONTRADOS Y SOLUCIONES
+Problema 1: Error al iniciar la máquina virtual
+Error: 0xc0000405 en Windows
+
+Solución:
+
+Se desinstaló y reinstaló VirtualBox en C:\Program Files
+
+Se desactivó temporalmente el firewall de Windows
+
+Funcionó correctamente después del reinicio
+
+Problema 2: Pantalla pequeña en Ubuntu
+Solución: Instalación de Guest Additions
+
+✅ VERIFICACIÓN DE LOGROS
+VirtualBox instalado correctamente
+
+ISO de Ubuntu descargada
+
+Máquina virtual creada con 4GB RAM, 2 núcleos, 25GB disco
+
+Ubuntu instalado sin errores
+
+Usuario y contraseña creados
+
+Guest Additions instaladas
+
+Pantalla completa funcionando
+
+10 comandos básicos probados en terminal
+
+🧠 APRENDIZAJES OBTENIDOS
+✅ Creación de máquinas virtuales
+
+✅ Instalación de Ubuntu desde cero
+
+✅ Uso de comandos básicos en terminal
+
+✅ Resolución de errores de virtualización
+
+✅ Importancia de Guest Additions
+
+
+
